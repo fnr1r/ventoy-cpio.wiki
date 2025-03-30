@@ -4,6 +4,7 @@ Here's what has been tested so far:
 |--------|-------------|
 | ❔     | Alpine Linux |
 | ✔     | Arch Linux  |
+| ✔     | Linux Mint  |
 | ✔     | Puppy Linux |
 | ✔     | Ubuntu      |
 
